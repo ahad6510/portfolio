@@ -888,24 +888,32 @@
     </div>
 
     <div class="project-card fade-in">
-      <div class="project-num">02 — FEB 2026</div>
+      <div class="project-num">02 — 2026</div>
       <div class="project-title">CleverDocs</div>
-      <div class="project-subtitle">GenAI · RAG · PDF Intelligence</div>
+      <div class="project-subtitle">GenAI · Multi-PDF RAG · Voice &amp; OCR</div>
       <p class="project-desc">
-        Secure RAG pipeline using LangChain, FAISS &amp; Gemini with an AI OCR fallback for scanned documents. Built Google OAuth2 auth with cookie-sync race-condition resolution in a cloud environment. Deployed on Streamlit Cloud with a custom daily quota system and graceful API rate-limit error handling.
+        Document-agnostic RAG platform powered by Groq (<code>openai/gpt-oss-120b</code>) with real-time token streaming and sub-second voice queries via Whisper (<code>whisper-large-v3-turbo</code>). Features a 3-mode retrieval router (balanced multi-PDF summaries, layout-aware section extraction, and IDF-scored hybrid search) with verifiable page-level citations and a local RapidOCR (ONNX) + PyMuPDF fallback for scanned PDFs. Secured with Google OAuth 2.0, persistent browser cookies, disk-backed user workspaces, and a shared daily quota engine.
       </p>
       <div class="project-tech">
         <span class="tech-tag">Python</span>
         <span class="tech-tag">LangChain</span>
         <span class="tech-tag">FAISS</span>
-        <span class="tech-tag">Gemini</span>
+        <span class="tech-tag">Groq API</span>
+        <span class="tech-tag">Whisper</span>
+        <span class="tech-tag">RapidOCR</span>
         <span class="tech-tag">Google OAuth2</span>
         <span class="tech-tag">Streamlit</span>
       </div>
-      <a href="https://github.com/ahad6510/CleverDocs---RAG-LangChain-Based-PDF-Summarizer" target="_blank" rel="noopener" class="project-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        View on GitHub
-      </a>
+      <div style="display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap;">
+        <a href="https://github.com/ahad6510/CleverDocs---RAG-LangChain-Based-PDF-Summarizer" target="_blank" rel="noopener" class="project-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          View on GitHub
+        </a>
+        <a href="https://cleverdocs---rag-langchain-based-pdf-summarizer-cdetlxutxrsnzq.streamlit.app/" target="_blank" rel="noopener" class="project-link" style="color: var(--accent2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
     </div>
 
     <div class="project-card fade-in">
