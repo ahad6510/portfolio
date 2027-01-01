@@ -625,7 +625,6 @@
     margin: 0 3rem;
   }
 
-
   /* RESUME DOWNLOAD CARD */
   .resume-download-card {
     display: flex;
@@ -684,6 +683,7 @@
     opacity: 1;
     transform: translateY(2px);
   }
+
   /* PROFILE PHOTO */
   .hero-photo-wrap {
     position: absolute;
@@ -733,8 +733,6 @@
     .contact-wrapper { grid-template-columns: 1fr; }
     footer { flex-direction: column; gap: 1rem; text-align: center; }
   }
-
-
 </style>
 </head>
 <body>
@@ -749,7 +747,6 @@
     <li><a href="#about">About</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -760,7 +757,7 @@
   <h1 class="hero-name">
     Abdul<br><span class="italic">Ahad</span><br>Khan
   </h1>
-<p class="hero-sub">
+  <p class="hero-sub">
     CS Engineer specializing in <strong>MERN Stack Development</strong>, <strong>Data Analytics</strong>, <strong>GenAI</strong> &amp; <strong>Agentic AI</strong>.
     Building intelligent, scalable systems — from autonomous AI workflows and RAG pipelines to full-stack web applications.
   </p>
@@ -773,7 +770,7 @@
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
       Get in Touch
     </a>
-   <a href="Resume.pdf" download="Abdul_Ahad_Khan_Resume.pdf" class="btn btn-resume">
+    <a href="Resume.pdf" download="Abdul_Ahad_Khan_Resume.pdf" class="btn btn-resume">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
       Download CV
     </a>
@@ -799,7 +796,7 @@
 
   <!-- Profile Photo + Badges -->
   <div class="hero-photo-wrap">
-<img src="pic.jpeg" alt="Abdul Ahad Khan" class="hero-photo" />
+    <img src="pic.jpeg" alt="Abdul Ahad Khan" class="hero-photo" />
     <div class="hero-photo-badge">
       <div class="dot"></div>
       <div><strong>Open to Opportunities</strong>Internships &amp; Full-time</div>
@@ -863,24 +860,31 @@
   <div class="projects-grid">
 
     <div class="project-card fade-in">
-      <div class="project-num">01 — JUNE 2026</div>
+      <div class="project-num">01 — 2026</div>
       <div class="project-title">GraphNest</div>
-      <div class="project-subtitle">Coding Platform · Live Interview Simulator</div>
+      <div class="project-subtitle">Online Assessment Platform · Proctored Coding Judge</div>
       <p class="project-desc">
-        A live coding workspace simulating real technical interviews — supporting C++, Python &amp; JavaScript execution against hidden test cases. Secured with Google OAuth 2.0 + JWT for persistent cross-device sessions. Features a 45-minute countdown timer (React hooks + localStorage) and a dual-architecture deploy: Vercel frontend + Render backend execution engine.
+        Full-stack technical assessment platform featuring code-gated multi-question OAs, server-synced timers, and multi-language execution (C++, Python &amp; JS) against hidden test suites via JDoodle. Integrates real-time automated proctoring with MongoDB violation logging, Google OAuth 2.0 + JWT sessions, and an automated Brevo email agent that notifies shortlisted candidates upon passing.
       </p>
       <div class="project-tech">
         <span class="tech-tag">Next.js</span>
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">MongoDB</span>
         <span class="tech-tag">Monaco Editor</span>
         <span class="tech-tag">JDoodle API</span>
-        <span class="tech-tag">Google OAuth 2.0</span>
-        <span class="tech-tag">JWT</span>
-        <span class="tech-tag">Vercel + Render</span>
+        <span class="tech-tag">Brevo API</span>
+        <span class="tech-tag">Proctoring</span>
       </div>
-      <a href="https://github.com/ahad6510/GraphNest" target="_blank" rel="noopener" class="project-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        View on GitHub
-      </a>
+      <div style="display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap;">
+        <a href="https://github.com/ahad6510/GraphNest" target="_blank" rel="noopener" class="project-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          View on GitHub
+        </a>
+        <a href="https://graph-nest-lime.vercel.app" target="_blank" rel="noopener" class="project-link" style="color: var(--accent2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
     </div>
 
     <div class="project-card fade-in">
@@ -1028,7 +1032,6 @@
       </div>
     </div>
   </div>
-  </div>
 </section>
 
 <div class="divider"></div>
@@ -1071,7 +1074,8 @@
         <span class="availability-text">Available immediately</span>
       </div>
       <div class="contact-email-big">khanahad6510@gmail.com</div>
-<a href="Resume.pdf" download="Resume.pdf" class="resume-download-card">        <div class="resume-download-icon">
+      <a href="Resume.pdf" download="Resume.pdf" class="resume-download-card">
+        <div class="resume-download-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         </div>
         <div class="resume-download-info">
